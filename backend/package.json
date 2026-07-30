@@ -1,0 +1,25 @@
+{
+  "name": "multi-autobot-backend",
+  "version": "1.0.0",
+  "description": "Bot unificado de ofertas — Magalu + Mercado Livre",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pino": "^10.3.1",
+    "puppeteer": "^24.42.0",
+    "qrcode": "^1.5.4",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "uuid": "^14.0.0"
+  }
+}
